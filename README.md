@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
 ![NLP](https://img.shields.io/badge/NLP-Enabled-green)
 ![ML](https://img.shields.io/badge/Machine%20Learning-Models-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+
 
 ---
 
